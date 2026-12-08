@@ -8,7 +8,7 @@ and escapes quoted titles.
 
 ```toml
 [dependencies]
-laravel-link-header = { git = "https://github.com/byteminus/laravel-link-header", tag = "v0.1.0" }
+laravel-link-header = { git = "https://github.com/byteminus/laravel-link-header", tag = "v1.0.0" }
 ```
 
 ## Use in a Laravel Rust handler
@@ -54,3 +54,6 @@ See [RFC 8288](https://www.rfc-editor.org/rfc/rfc8288.html) for the Link header
 format. Run `cargo test` to exercise the supported inputs and rejection cases.
 
 MIT licensed.
+
+
+See the package documentation for Laravel Rust integration. This release documents compatibility with the Laravel Rust 0.2 API.
