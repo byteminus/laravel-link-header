@@ -1,0 +1,9 @@
+[package]
+name = "laravel-links-example"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+laravel-rust = { version = "0.2", default-features = false }
+laravel-link-header = { path = "../.." }

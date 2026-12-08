@@ -1,0 +1,14 @@
+[package]
+name = "laravel-link-header"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.99"
+description = "Build HTTP Link response headers for Laravel Rust"
+license = "MIT"
+repository = "https://github.com/byteminus/laravel-link-header"
+readme = "README.md"
+keywords = ["laravel", "http", "pagination", "link"]
+categories = ["web-programming::http-server"]
+
+[dependencies]
+http = "1"
